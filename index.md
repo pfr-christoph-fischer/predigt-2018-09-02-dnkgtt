@@ -10,7 +10,7 @@ summary: "Immer wieder das Gleiche: Wenn es mir schlecht geht, dann vergesse ich
 source: pfarrplaner
 source_id: "143@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"#dnkgtt\"."
-audio: audio.mp3
+audio: dnkgtt.mp3
 audio_duration: "21:20"
 legacy_id: 143
 events:
